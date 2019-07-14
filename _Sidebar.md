@@ -4,5 +4,5 @@
 1. Step 2
 1. Step 3
 1. Extra Challenges
-1. Shopping List
+1. [Shopping List](https://github.com/sreejagpt/smart-tote/wiki/Shopping-List)
 1. Additional Reading
