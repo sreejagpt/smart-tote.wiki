@@ -13,6 +13,7 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 * A laptop & charger
 * A copy of the [codebase](https://github.com/sreejagpt/smart-tote) cloned on your machine (follow the readme instructions). If you can't use git to clone the codebase, ask for the USB drive with the files on it.
 * A smart tote
+* A USB-microUSB cable
 
 ## The Circuit
 
