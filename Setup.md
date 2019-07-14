@@ -24,16 +24,17 @@ The current mode is displayed in the lower right corner of the window, next to t
 
 ## Plug In Your Tote Bag
 
-Connect your circuit using the microUSB cable you have been provided. You should immediately see a little LED flashing on the device. It should look like this:
+![Load Python Code Using Mu Editor](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_load_code.png)
+
+
+Connect your circuit using the microUSB cable you have been provided. Click the **Load Code** icon in Mu Editor, and find the **code.py** file on your **CIRCUITPYTHON** drive on your laptop.
+
+Look at the **Gemma M0** on your tote. You should immediately see a little LED flashing on the device. It should look like this:
 
 //TODO GIF
 
-![Load Python Code Using Mu Editor](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_load_code.png)
-
-Click the **Load Code** icon in Mu Editor, and find the **code.py** file on your **CIRCUITPYTHON** drive on your laptop.
-
 ## All Done?
-You're ready to start the workshop - proceed to Step 1!
+You're now ready to start the workshop - proceed to Step 1!
 
 
 
