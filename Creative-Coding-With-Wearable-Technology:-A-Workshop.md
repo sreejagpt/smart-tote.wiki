@@ -2,6 +2,8 @@
 
 Welcome to Creative Coding With Wearable Technology at Hopper Down Under!
 
+<img src="https://github.com/sreejagpt/smart-tote/blob/master/images/smart_tote_explained.png" alt="Smart Tote" width=200px/>
+
 We are going to create an IOT enabled tote bag that lights up when it gets dark outside! You will be provided with a tote bag with a sample circuit and some skeleton code. Most of the code is written for you, simply follow the steps to get your tote bag light up! 💡
 
 ## What do you need?
