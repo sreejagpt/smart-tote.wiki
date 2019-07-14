@@ -1,18 +1,14 @@
-# ............: A Workshop
+# Creative Coding With Wearable Technology : A Workshop
 
-# Aim
+## Aim
 
-* We are going to create an IOT enabled tote bag that lights up when it gets dark outside! You will be provided with a tote bag with a sample circuit and some skeleton code. Most of the code is written for you, simply follow the steps to get your tote bag lights UP!
+* We are going to create an IOT enabled tote bag that lights up when it gets dark outside! You will be provided with a tote bag with a sample circuit and some skeleton code. Most of the code is written for you, simply follow the steps to get your tote bag light up! 💡
 
-# What do you need?
--------------------------------------------------------------------
+## What do you need?
 
-
-
-* A laptop
-* Copy installation files from the USB (Pick the folder corresponding to your operating system)
-* A twitter account (Make sure you make your twitter account public for this workshop. See [here](http://www.wikihow.com/Make-Your-Twitter-Account-Private) for how to make your twitter account public)
-* Pair up!
+* A laptop & charger
+* A copy of the [codebase](https://github.com/sreejagpt/smart-tote) cloned on your machine (follow the readme instructions). If you can't use git to clone the codebase, ask for the USB drive with the files on it.
+* A smart tote
 
 # Parts List
 
