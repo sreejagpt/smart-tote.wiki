@@ -8,7 +8,11 @@ To put code on your smart tote, you will need to install Mu Editor, which is a P
 
 [Other](https://codewith.mu/en/download)
 
-## Plug In Your Tote Bag
+## Windows Machines - Install A Driver
+
+If you have a Windows Machine, use the [instructions here](https://learn.adafruit.com/adafruit-gemma-m0/windows-driver-installation) to install drivers that will help you write and upload code.
+
+## Start Mu Editor
 
 ![Dialog box when opening Mu Editor for the first time](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_step_1.png)
 
@@ -17,6 +21,10 @@ When you start Mu Editor for the first time, you will be prompted to select your
 ![Warning in CircuitPython when board not connected](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_step_2.png)
 
 The current mode is displayed in the lower right corner of the window, next to the "gear" icon. If the mode says "Microbit" or something else, click on that and then choose "Adafruit" in the dialog box that appears.
+
+## Plug In Your Tote Bag
+
+Connect your circuit using the microUSB cable you have been provided.
 
 ## All Done?
 You're ready to start the workshop - proceed to Step 1!
