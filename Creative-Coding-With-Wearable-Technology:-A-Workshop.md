@@ -23,8 +23,9 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 ### About
 
 * The **Photocell sensor** detects ambient light
+* The **10KΩ resistor** makes it easier to measure voltage across the **photocell sensor** so we can tell how bright it is outside
 * The **Gemma M0** is the central computer that lights up the **NeoPixel LED** if the light gets dimmer
-* The **10KΩ resistor** helps us measure voltage across the *photocell sensor* so we can measure how bright it is outside
+
 
 ## Ready?
 
