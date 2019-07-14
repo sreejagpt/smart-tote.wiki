@@ -24,11 +24,6 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 * The **Gemma M0** is the central computer that lights up the **NeoPixel LED** if the light gets dimmer
 * The **10KΩ resistor** helps us measure voltage across the *photocell sensor* so we can measure how bright it is outside
 
-
-## Building the Circuit
-
-// TODO
-
 ## Ready?
 
 Proceed to [Setup!](https://github.com/sreejagpt/smart-tote/wiki/Setup)
