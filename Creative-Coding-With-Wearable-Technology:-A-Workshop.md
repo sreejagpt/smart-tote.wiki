@@ -12,19 +12,23 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 * A copy of the [codebase](https://github.com/sreejagpt/smart-tote) cloned on your machine (follow the readme instructions). If you can't use git to clone the codebase, ask for the USB drive with the files on it.
 * A smart tote
 
-# The Circuit
+## The Circuit
+
+### Diagram
 
 <img src="https://github.com/sreejagpt/smart-tote/blob/master/images/smart_tote_circuit_diagram.png" alt="Circuit Diagram - Smart Tote" width="300"/>
+
+### About
 
 * The **Photocell sensor** detects ambient light
 * The **Gemma M0** is the central computer that lights up the **NeoPixel LED** if the light gets dimmer
 * The **10KΩ resistor** helps us measure voltage across the *photocell sensor* so we can measure how bright it is outside
 
 
-# Building the Circuit
+## Building the Circuit
 
 // TODO
 
-# Ready?
+## Ready?
 
 Proceed to [Setup!](https://github.com/sreejagpt/smart-tote/wiki/Setup)
