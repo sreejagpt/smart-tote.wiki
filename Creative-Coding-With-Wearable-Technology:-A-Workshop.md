@@ -22,5 +22,3 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 # Ready?
 
 Proceed to [Setup!](https://github.com/sreejagpt/smart-tote/wiki/Setup)
-
-Welcome to the smart-tote wiki!
