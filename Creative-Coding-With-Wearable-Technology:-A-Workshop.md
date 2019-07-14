@@ -1,10 +1,12 @@
-# Creative Coding With Wearable Technology : A Workshop
-
 ## Aim
 
-* We are going to create an IOT enabled tote bag that lights up when it gets dark outside! You will be provided with a tote bag with a sample circuit and some skeleton code. Most of the code is written for you, simply follow the steps to get your tote bag light up! 💡
+Welcome to Creative Coding With Wearable Technology at Hopper Down Under!
+
+We are going to create an IOT enabled tote bag that lights up when it gets dark outside! You will be provided with a tote bag with a sample circuit and some skeleton code. Most of the code is written for you, simply follow the steps to get your tote bag light up! 💡
 
 ## What do you need?
+
+If you are part of the Hopper Down Under 2019 workshop, you should have with you:
 
 * A laptop & charger
 * A copy of the [codebase](https://github.com/sreejagpt/smart-tote) cloned on your machine (follow the readme instructions). If you can't use git to clone the codebase, ask for the USB drive with the files on it.
