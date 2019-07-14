@@ -1,0 +1,8 @@
+1. [Introduction](https://github.com/sreejagpt/smart-tote/wiki/Creative-Coding-With-Wearable-Technology:-A-Workshop)
+1. [Setup](https://github.com/sreejagpt/smart-tote/wiki/Setup)
+1. [Step 1](https://github.com/sreejagpt/smart-tote/wiki/Step-1)
+1. Step 2
+1. Step 3
+1. Extra Challenges
+1. Shopping List
+1. Additional Reading
