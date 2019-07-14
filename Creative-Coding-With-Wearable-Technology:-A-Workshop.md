@@ -14,7 +14,7 @@ If you are part of the Hopper Down Under 2019 workshop, you should have with you
 
 # The Circuit
 
-![Circuit Diagram - Smart Tote](https://github.com/sreejagpt/smart-tote/blob/master/images/smart_tote_circuit_diagram.png)
+<img src="https://github.com/sreejagpt/smart-tote/blob/master/images/smart_tote_circuit_diagram.png" alt="Circuit Diagram - Smart Tote" width="300"/>
 
 # Building the Circuit
 
