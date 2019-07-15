@@ -18,6 +18,12 @@ Your light sensor is the component at the top of your circuit. The voltage measu
 
 * If you are getting wildly different readings, there could be something wrong with your circuit or your sensor. Go ahead and ask for help!
 
+## All Done?
+
+There are no visual changes at the end of this step. Your onboard LED should no longer be blinking, though. Your smart tote should look like this:
+
+// TODO gif
+
 ## Onward!
 
-Now that your sensor is calibrated to the light in the room, let's move on to [Step 2]()!
+Now that your sensor is calibrated to the light in the room, let's move on to [Step 2](https://github.com/sreejagpt/smart-tote/wiki/Step-2)!
