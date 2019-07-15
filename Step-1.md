@@ -14,3 +14,10 @@ Your light sensor is the component at the top of your circuit. The voltage measu
 
 <img src="https://github.com/sreejagpt/smart-tote/blob/master/images/step1_serial.png" alt="The Serial Icon In Mu Editor" width=500px/>
 
+* Take a look at the printed values. Are you getting a fairly consistent reading? If so, this is the voltage measured across your light sensor in normal light. Copy this value (or an approximate average of 4-5 values) and keep it pasted somewhere for later.
+
+* If you are getting wildly different readings, there could be something wrong with your circuit or your sensor. Go ahead and ask for help!
+
+## Onward!
+
+Now that your sensor is calibrated to the light in the room, let's move on to [Step 2]()!
