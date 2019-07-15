@@ -29,6 +29,8 @@ The current mode is displayed in the lower right corner of the window, next to t
 
 Connect your circuit using the microUSB cable you have been provided. Click the **Load Code** icon in Mu Editor, and find the **code.py** file on your **CIRCUITPYTHON** drive on your laptop.
 
+Uncomment Line 12 by removing the `#` symbol at the start of the line and indenting the rest of the line to the far left, same as all the lines above it. Save your code.
+
 Look at the **Gemma M0** on your tote. You should immediately see a little LED flashing on the device. It should look like this:
 
 //TODO GIF
