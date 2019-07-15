@@ -6,7 +6,7 @@ To put code on your smart tote, you will need to install Mu Editor, which is a P
 
 [MacOS Download & Installation](https://codewith.mu/en/howto/1.0/install_macos)
 
-[Other](https://codewith.mu/en/download)
+[Other Operating System Download & Installation](https://codewith.mu/en/download)
 
 ## Windows Machines - Install A Driver
 
