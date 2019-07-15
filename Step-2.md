@@ -15,4 +15,4 @@ If you have successfully been able to set colours on your **NeoPixel LED**, conf
 
 ## Onward!
 
-You are now ready to connect everything up and make your smart tote shine! Proceed to [Step 3]().
+You are now ready to connect everything up and make your smart tote shine! Proceed to [Step 3](https://github.com/sreejagpt/smart-tote/wiki/Step-3).
