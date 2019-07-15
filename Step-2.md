@@ -4,7 +4,8 @@ You will be using the **external NeoPixel LED** on your circuit to display fun c
 
 ## The Task
 
-https://github.com/sreejagpt/smart-tote/blob/master/step2/code.py
+* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step2/code.py) into your open `code.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
+
 
 ## All Done?
 
