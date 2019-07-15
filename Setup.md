@@ -34,7 +34,7 @@ Look at the **Gemma M0** on your tote. You should immediately see a little LED f
 //TODO GIF
 
 ## All Done?
-You're now ready to start the workshop - proceed to Step 1!
+You're now ready to start the workshop - proceed to [Step 1](https://github.com/sreejagpt/smart-tote/wiki/Step-1)!
 
 
 
