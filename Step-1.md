@@ -6,5 +6,7 @@ Your light sensor is the component at the top of your circuit. The voltage measu
 
 <img src="https://github.com/sreejagpt/smart-tote/blob/master/images/step1_sensor.jpg" alt="Light Sensor Marked On Circuit" width=250px/>
 
-## 
+## The Task
+
+* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step1/code.py) into your open `code.py` file in Mu Editor.
 
