@@ -20,4 +20,4 @@ Grab some stickers and craft products and dress your smart tote up! 🌸💄
 
 ## Onward!
 
-If you're happy with your creative coding, walk around and look at what the other attendees have come up with! There is also a section which suggests how you can go home and [extend the problem]() - give it a read!
+If you're happy with your creative coding, walk around and look at what the other attendees have come up with! There is also a section which suggests how you can go home and [extend the problem](https://github.com/sreejagpt/smart-tote/wiki/Extra-Challenges) - give it a read!
