@@ -12,7 +12,7 @@ This is the step where all your hard work comes together to make the final smart
 
 Like we said before, there are no wrong answers in this creative coding workshop. If you would like some inspiration on how to get coding creatively on your smart tote though, there is a potential solution [here](https://github.com/sreejagpt/smart-tote/blob/master/zz_final/code.py) which makes the led light up in rainbow colours in normal light, but bright green in dim light. It looks like this:
 
-//TODO gif
+<img src="https://github.com/sreejagpt/smart-tote/blob/master/images/final.gif" alt="The Serial Icon In Mu Editor" width=500px/>
 
 ## All Done?
 
