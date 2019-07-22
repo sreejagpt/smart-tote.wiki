@@ -22,7 +22,7 @@ Your light sensor is the component at the top of your circuit. The voltage measu
 
 There are no visual changes at the end of this step. Your onboard LED should no longer be blinking, though. Your smart tote should look like this:
 
-// TODO gif
+[Step1 All Done](https://github.com/sreejagpt/smart-tote/blob/master/images/step1_done.JPG)
 
 ## Onward!
 
