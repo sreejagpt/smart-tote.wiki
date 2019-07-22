@@ -37,9 +37,7 @@ Once you're done editing the code, make sure you hit the **Save** Icon in Mu Edi
 
 Look at the **Gemma M0** on your tote. You should immediately see a little LED flashing on the device. It should look like this:
 
-<video width="320" height="240" controls>
-  <source src="https://github.com/sreejagpt/smart-tote/tree/master/images/step0.mov" type="video/mp4">
-</video>
+![Setup done](https://github.com/sreejagpt/smart-tote/blob/master/images/step0.gif)
 
 ## Onward!
 
