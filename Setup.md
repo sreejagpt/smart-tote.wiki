@@ -27,7 +27,7 @@ The current mode is displayed in the lower right corner of the window, next to t
 ![Load Python Code Using Mu Editor](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_load_code.png)
 
 
-Connect your circuit using the microUSB cable you have been provided. Click the **Load Code** icon in Mu Editor, and find the **code.py** file on your **CIRCUITPYTHON** drive on your laptop.
+Connect your circuit using the microUSB cable you have been provided. Click the **Load Code** icon in Mu Editor, and find the **main.py** file on your **CIRCUITPYTHON** drive on your laptop.
 
 Read the comments in the code carefully and complete the tasks they ask you to do. Ask for help if you're not sure what to do!
 
