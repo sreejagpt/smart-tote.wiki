@@ -4,7 +4,7 @@ This is the step where all your hard work comes together to make the final smart
 
 ## The Task
 
-* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step3/code.py) into your open `code.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
+* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step3/code.py) into your open `main.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
 * Read through the instruction comments in the code carefully. The variable `led_brightness` can be used to control the **NeoPixel LED's** brightness if you like. How would you do that, based on what you learned in Step2?
 * How else could you program your LED to behave based on how dim or bright it is? Get creative, there are no wrong answers! Try it all out! And don't forget to ask for help if you need it!
 
