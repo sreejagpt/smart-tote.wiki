@@ -8,7 +8,7 @@ Your light sensor is the component at the top of your circuit. The voltage measu
 
 ## The Task
 
-* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step1/code.py) into your open `code.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
+* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step1/code.py) into your open `main.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
 * Your sensor should now start measuring the light hitting it and start sending the values to your **Gemma M0 microcontroller** to start printing out!
 * To read the printed out values, click the **Serial Icon** in Mu Editor. This will open a window to the bottom of your editor where you will be able to see the voltage values being printed out.
 
