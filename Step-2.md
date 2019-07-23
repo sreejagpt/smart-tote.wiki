@@ -4,7 +4,7 @@ You will be using the **external NeoPixel LED** on your circuit to display fun c
 
 ## The Task
 
-* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step2/code.py) into your open `code.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
+* Copy [this skeleton code](https://github.com/sreejagpt/smart-tote/blob/master/step2/code.py) into your open `main.py` file in Mu Editor. Hit Save (Cmd+S/Ctrl+S).
 * Read through each comment in the `while` loop carefully. The neopixel_helper functions come from a `neopixel_helper.py` file which is already loaded on your device. You can refer to it [here](https://github.com/sreejagpt/smart-tote/blob/master/step2/neopixel_helper.py) to help you with the tasks in the comments.
 
 ## All Done?
