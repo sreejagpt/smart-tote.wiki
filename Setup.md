@@ -22,15 +22,13 @@ When you start Mu Editor for the first time, you will be prompted to select your
 
 The current mode is displayed in the lower right corner of the window, next to the "gear" icon. If the mode says "Microbit" or something else, click on that and then choose "Adafruit" in the dialog box that appears.
 
-## Plug In Your Tote Bag
-
-![Load Python Code Using Mu Editor](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_load_code.png)
-
 ## Connect Your Smart Tote To Your Computer
 
 Connect your circuit using the microUSB cable you have been provided. 
 
 ## Start Writing Code
+
+![Load Python Code Using Mu Editor](https://github.com/sreejagpt/smart-tote/blob/master/images/circuitpython_load_code.png)
 
 Click the **Load Code** icon in Mu Editor, and find the **main.py** file on your **CIRCUITPYTHON** drive on your laptop.
 
