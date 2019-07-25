@@ -11,7 +11,7 @@ You will be using the **external NeoPixel LED** on your circuit to display fun c
 
 If you have successfully been able to set colours on your **NeoPixel LED**, configure its brightness and made it cycle through rainbow colours, your smart tote should now look something like this:
 
-// TODO gif
+<img src="https://github.com/sreejagpt/smart-tote/blob/master/images/rainbow_gif.gif" alt="Rainbow colours cycling on smart tote" width=250px/>
 
 ## Onward!
 
